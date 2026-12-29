@@ -1,2 +1,6 @@
 node_modules
 dist/
+.cloudflare/
+cloudflare/seed.sql
+.dev.vars
+
