@@ -7,6 +7,8 @@ export default defineConfig({
     name: 'moby-thesaurus',
     entrypoint,
     compatibilityDate: '2026-12-28',
+    domains: ['moby-thesaurus.org', 'www.moby-thesaurus.org'],
+    workersDev: true,
     env: {
       DB: bindings.d1({
         id: 'f6daa873-b340-4b75-9640-5fdb856d81f8',
