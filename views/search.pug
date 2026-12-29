@@ -2,11 +2,6 @@ extends layout
 
 block content
 
-  p.banner
-    | Hey! Check out 🍒 
-    a(href="https://wordnerd.fun/" + q) wordnerd.fun 
-    | 🍒 for more kooky kinky word stuff.
-
   if searchResults.length === 0
     p.weak= "No entry for " + q + "."
 

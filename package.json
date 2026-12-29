@@ -26,10 +26,13 @@
   "author": "Zeke Sikelianos <zeke@sikelianos.com> (http://zeke.sikelianos.com/)",
   "license": "MIT",
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.2.3",
+    "cf": "^1.4.0",
     "mocha": "^3.0.2",
     "nodemon": "^2.0.6",
     "puppeteer": "^19.0.0",
-    "standard": "^16.0.3"
+    "standard": "^16.0.3",
+    "vite": "^8.4.6"
   },
   "dependencies": {
     "express": "^4.1.0",
@@ -41,7 +44,13 @@
   "standard": {
     "env": {
       "mocha": true
-    }
+    },
+    "globals": [
+      "Request",
+      "Response",
+      "Headers",
+      "crypto"
+    ]
   },
   "icon": "public/images/apple-touch-icon-152x152.png"
 }
